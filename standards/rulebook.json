@@ -1,0 +1,44 @@
+{
+  "version": "1.0-prototype",
+  "status": "Prototype assumptions written by the IS 4495 team. Each rule must be confirmed with the pilot program and its funder before use in a real report.",
+  "confidence_threshold": {
+    "default": 0.9,
+    "jobs_created": 0.9,
+    "private_capital_raised": 0.9,
+    "grant_funding": 0.9,
+    "revenue": 0.9,
+    "naics_code": 0.85,
+    "founder_race_ethnicity": 0.95
+  },
+  "random_audit_rate": 0.05,
+  "jobs": {
+    "counts_as_job": ["full_time"],
+    "reported_but_not_counted": ["part_time"],
+    "excluded": ["contractor", "intern"],
+    "unknown_type_policy": "count 0 and flag for review (conservative default)",
+    "hire_outside_period_policy": "exclude and flag",
+    "departures_policy": "do not subtract from jobs created; flag so the reviewer can check jobs-retained reporting"
+  },
+  "capital": {
+    "private": ["equity", "convertible", "debt", "friends_family"],
+    "private_needs_verification": ["friends_family"],
+    "grant": ["federal_grant", "other_grant"],
+    "excluded": ["eda_grant", "not_closed"],
+    "not_closed_policy": "exclude (term sheets, soft-circled, expected-to-close) and flag",
+    "eda_policy": "exclude EDA-funded money from private capital, per the metric definition"
+  },
+  "revenue": {
+    "monthly_policy": "convert monthly figures to the quarter (sum named months, or 3 x MRR) and flag for review",
+    "missing_policy": "leave blank and flag; never estimate"
+  },
+  "demographics": {
+    "policy": "self-identification only; blank or declined stays 'Not reported'; never infer"
+  },
+  "entity_resolution": {
+    "auto_link_score": 90,
+    "review_link_score": 75
+  },
+  "period": {
+    "quarters": {"Q1": [1, 2, 3], "Q2": [4, 5, 6], "Q3": [7, 8, 9], "Q4": [10, 11, 12]}
+  }
+}

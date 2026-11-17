@@ -1,0 +1,14 @@
+{
+  "standard": "EDA Non-Infrastructure Metrics v2.0 (Build to Scale) - prototype field subset",
+  "source": "https://omb.report/icr/202607-0610-001/doc/171408200.pdf",
+  "version": "2.0-prototype",
+  "note": "Field names and counting rules below are the consulting team's PROTOTYPE interpretation. Confirm every definition against the funder's current form and guidance before any real report is filed.",
+  "fields": [
+    {"id": "jobs_created", "label": "Jobs created (new full-time employees this period)", "type": "integer", "unit": "jobs", "report_order": 1},
+    {"id": "private_capital_raised", "label": "Private capital raised (closed, excluding EDA and other grants)", "type": "currency", "unit": "USD", "report_order": 2},
+    {"id": "grant_funding", "label": "Grant funding received (non-EDA; reported separately from private capital)", "type": "currency", "unit": "USD", "report_order": 3},
+    {"id": "revenue", "label": "Revenue this period", "type": "currency", "unit": "USD", "report_order": 4},
+    {"id": "naics_code", "label": "Industry (2022 NAICS code)", "type": "code", "unit": "NAICS 2022", "report_order": 5},
+    {"id": "founder_race_ethnicity", "label": "Founder race/ethnicity (SPD 15, self-reported only)", "type": "multi", "unit": "SPD 15 2024", "report_order": 6}
+  ]
+}

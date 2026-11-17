@@ -1,0 +1,237 @@
+{
+  "cycle": "2026-Q3",
+  "note": "Hand-written stress set; null = cannot be determined, ask the founder.",
+  "responses": [
+    {
+      "cycle": "2026-Q3",
+      "company_id": "S01",
+      "company_name_as_written": "Prairie Pixel",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 0,
+        "grant_funding": 10000,
+        "revenue": null,
+        "naics_code": "513210",
+        "founder_race_ethnicity": [
+          "Hispanic or Latino"
+        ]
+      },
+      "why_hard": "slang, Upwork contractor, pitch-competition prize, revenue range"
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "S02",
+      "company_name_as_written": "Oquirrh Optics",
+      "answer": {
+        "jobs_created": 3,
+        "private_capital_raised": 2000000,
+        "grant_funding": 750000,
+        "revenue": 0,
+        "naics_code": "334511",
+        "founder_race_ethnicity": []
+      },
+      "why_hard": "headcount change instead of named hires"
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "S03",
+      "company_name_as_written": "Kodiak Kitchens",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 350000,
+        "grant_funding": 0,
+        "revenue": 210450,
+        "naics_code": "722513",
+        "founder_race_ethnicity": [
+          "Asian"
+        ]
+      },
+      "why_hard": "promotion is not a new job; cents in revenue"
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "S04",
+      "company_name_as_written": "Glacier Grid",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 300000,
+        "grant_funding": 0,
+        "revenue": 1100000,
+        "naics_code": "513210",
+        "founder_race_ethnicity": []
+      },
+      "why_hard": "'no new hires' plus a full-time conversion; unlabeled raise"
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "S05",
+      "company_name_as_written": "Wildflower Wellness",
+      "answer": {
+        "jobs_created": 2,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 135000,
+        "naics_code": null,
+        "founder_race_ethnicity": []
+      },
+      "why_hard": "emoji, monthly revenue, industry outside the NAICS subset"
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "S06",
+      "company_name_as_written": "Bear Lake Brewing",
+      "answer": {
+        "jobs_created": null,
+        "private_capital_raised": 100000,
+        "grant_funding": 0,
+        "revenue": 62000,
+        "naics_code": "312120",
+        "founder_race_ethnicity": [
+          "Hispanic or Latino",
+          "White"
+        ]
+      },
+      "why_hard": "employment type missing; family money plus a loan"
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "S07",
+      "company_name_as_written": "Timp Robotics",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 400000,
+        "grant_funding": 0,
+        "revenue": 95000,
+        "naics_code": null,
+        "founder_race_ethnicity": [
+          "Asian"
+        ]
+      },
+      "why_hard": "layoffs; industry outside subset"
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "S08",
+      "company_name_as_written": "Spanish Fork Foods",
+      "answer": {
+        "jobs_created": 2,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 33000,
+        "naics_code": "311999",
+        "founder_race_ethnicity": [
+          "Hispanic or Latino"
+        ]
+      },
+      "why_hard": "Spanish-language answers"
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "S09",
+      "company_name_as_written": "Lone Peak Legal Tech",
+      "answer": {
+        "jobs_created": null,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 0,
+        "naics_code": "513210",
+        "founder_race_ethnicity": [
+          "Black or African American"
+        ]
+      },
+      "why_hard": "founders going on payroll (program policy question); EDA money; 'pre-rev'"
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "S10",
+      "company_name_as_written": "Cache Valley Cattle Co",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 49800,
+        "revenue": 252000,
+        "naics_code": null,
+        "founder_race_ethnicity": []
+      },
+      "why_hard": "seasonal temp workers; units x price with '/head'"
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "S11",
+      "company_name_as_written": "Moab Mapworks",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 650000,
+        "grant_funding": 0,
+        "revenue": 12000,
+        "naics_code": "513210",
+        "founder_race_ethnicity": [
+          "American Indian or Alaska Native"
+        ]
+      },
+      "why_hard": "'FT' abbreviation and numeric date"
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "S12",
+      "company_name_as_written": "Ogden Organics",
+      "answer": {
+        "jobs_created": null,
+        "private_capital_raised": 1500,
+        "grant_funding": 0,
+        "revenue": null,
+        "naics_code": "111998",
+        "founder_race_ethnicity": [
+          "Native Hawaiian or Pacific Islander"
+        ]
+      },
+      "why_hard": "employment type missing; revenue range"
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "S13",
+      "company_name_as_written": "Provo Payments",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 600000,
+        "naics_code": "522320",
+        "founder_race_ethnicity": null
+      },
+      "why_hard": "round closed after the quarter; ARR not quarterly revenue; 'Indian' is ambiguous under SPD 15"
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "S14",
+      "company_name_as_written": "Sugarhouse Studio",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 25000,
+        "grant_funding": 0,
+        "revenue": 18500,
+        "naics_code": "541810",
+        "founder_race_ethnicity": [
+          "White"
+        ]
+      },
+      "why_hard": "hires start after the quarter; revenue without a $ sign"
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "S15",
+      "company_name_as_written": "Dixie Drone Works",
+      "answer": {
+        "jobs_created": 2,
+        "private_capital_raised": 0,
+        "grant_funding": 100000,
+        "revenue": 27000,
+        "naics_code": "115112",
+        "founder_race_ethnicity": [
+          "Black or African American"
+        ]
+      },
+      "why_hard": "two hires in one clause pair; state grant"
+    }
+  ]
+}

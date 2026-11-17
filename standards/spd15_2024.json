@@ -1,0 +1,16 @@
+{
+  "standard": "OMB Statistical Policy Directive No. 15 (2024 revision)",
+  "source": "https://spd15revision.gov/content/spd15revision/en/2024-spd15.html",
+  "version": "2024",
+  "rule": "Map ONLY explicit self-identification. Never infer from names, photos, language, or writing style. Blank or 'prefer not to say' stays 'Not reported'. Respondents may select more than one category.",
+  "categories": {
+    "American Indian or Alaska Native": ["american indian", "alaska native", "native american", "navajo", "dine", "diné", "ute", "shoshone", "paiute", "goshute", "cherokee", "lakota", "hopi", "tribal member", "indigenous"],
+    "Asian": ["asian", "chinese", "indian american", "south asian", "filipino", "vietnamese", "korean", "japanese", "hmong", "taiwanese", "pakistani"],
+    "Black or African American": ["black", "african american", "nigerian", "ethiopian", "somali", "jamaican", "haitian", "ghanaian"],
+    "Hispanic or Latino": ["hispanic", "latino", "latina", "latinx", "mexican", "mexican-american", "puerto rican", "salvadoran", "cuban", "colombian", "guatemalan", "chicano", "chicana"],
+    "Middle Eastern or North African": ["middle eastern", "north african", "mena", "lebanese", "iranian", "egyptian", "syrian", "moroccan", "israeli", "iraqi", "arab"],
+    "Native Hawaiian or Pacific Islander": ["native hawaiian", "pacific islander", "samoan", "tongan", "chamorro", "fijian", "marshallese"],
+    "White": ["white", "caucasian", "european american"]
+  },
+  "not_reported_phrases": ["prefer not", "decline", "rather not", "n/a", "na", "skip", "no answer"]
+}

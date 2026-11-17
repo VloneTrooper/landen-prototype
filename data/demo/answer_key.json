@@ -1,0 +1,1171 @@
+{
+  "program": "Wasatch Venture Accelerator (fictional EDA Build to Scale grantee)",
+  "seed": 4495,
+  "fields": [
+    "jobs_created",
+    "private_capital_raised",
+    "grant_funding",
+    "revenue",
+    "naics_code",
+    "founder_race_ethnicity"
+  ],
+  "note": "Answer key under the prototype rulebook (standards/rulebook.json). revenue=null means it cannot be determined from the survey and the right action is to ask the founder.",
+  "responses": [
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C01",
+      "company_name_as_written": "GrainTech",
+      "canonical_name": "GrainTech",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 42000,
+        "naics_code": "333111",
+        "founder_race_ethnicity": [
+          "Hispanic or Latino"
+        ]
+      },
+      "traps": [
+        "intern hire",
+        "not_closed funding",
+        "part_time hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C02",
+      "company_name_as_written": "Sol Robotics",
+      "canonical_name": "Sol Robotics",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 75000,
+        "grant_funding": 0,
+        "revenue": 12500,
+        "naics_code": "333111",
+        "founder_race_ethnicity": []
+      },
+      "traps": [
+        "intern hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C03",
+      "company_name_as_written": "Hive Health",
+      "canonical_name": "Hive Health",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 40000,
+        "grant_funding": 0,
+        "revenue": 12500,
+        "naics_code": "513210",
+        "founder_race_ethnicity": [
+          "Asian"
+        ]
+      },
+      "traps": [
+        "not_closed funding",
+        "part_time hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C04",
+      "company_name_as_written": "Mesa Labs",
+      "canonical_name": "Mesa Labs",
+      "answer": {
+        "jobs_created": 3,
+        "private_capital_raised": 0,
+        "grant_funding": 100000,
+        "revenue": 27000,
+        "naics_code": "541380",
+        "founder_race_ethnicity": []
+      },
+      "traps": [
+        "federal_grant funding",
+        "monthly recurring revenue"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C05",
+      "company_name_as_written": "Peak Pulse",
+      "canonical_name": "Peak Pulse",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 275000,
+        "revenue": 58900,
+        "naics_code": "334510",
+        "founder_race_ethnicity": [
+          "White"
+        ]
+      },
+      "traps": [
+        "federal_grant funding",
+        "not_closed funding",
+        "part_time hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C06",
+      "company_name_as_written": "Wasatch Wattage",
+      "canonical_name": "Wasatch Wattage",
+      "answer": {
+        "jobs_created": 3,
+        "private_capital_raised": 0,
+        "grant_funding": 75000,
+        "revenue": 12000,
+        "naics_code": "221114",
+        "founder_race_ethnicity": [
+          "American Indian or Alaska Native"
+        ]
+      },
+      "traps": [
+        "departure",
+        "federal_grant funding",
+        "monthly recurring revenue"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C07",
+      "company_name_as_written": "Canyon Cartography",
+      "canonical_name": "Canyon Cartography",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 500000,
+        "grant_funding": 0,
+        "revenue": 27000,
+        "naics_code": "334511",
+        "founder_race_ethnicity": [
+          "Black or African American"
+        ]
+      },
+      "traps": [
+        "monthly recurring revenue"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C08",
+      "company_name_as_written": "Basin Bites",
+      "canonical_name": "Basin Bites",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 50000,
+        "grant_funding": 0,
+        "revenue": 18000,
+        "naics_code": "311999",
+        "founder_race_ethnicity": []
+      },
+      "traps": [
+        "unpaid helper is not a job",
+        "bank loan counts as private capital under the prototype rulebook"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C09",
+      "company_name_as_written": "Ledgerly",
+      "canonical_name": "Ledgerly",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 500000,
+        "grant_funding": 0,
+        "revenue": 0,
+        "naics_code": "522320",
+        "founder_race_ethnicity": [
+          "Middle Eastern or North African"
+        ]
+      },
+      "traps": [
+        "contractor hire",
+        "not_closed funding"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C10",
+      "company_name_as_written": "Alta Genomics",
+      "canonical_name": "Alta Genomics",
+      "answer": {
+        "jobs_created": 2,
+        "private_capital_raised": 150000,
+        "grant_funding": 0,
+        "revenue": 58900,
+        "naics_code": "541714",
+        "founder_race_ethnicity": [
+          "Asian"
+        ]
+      },
+      "traps": []
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C11",
+      "company_name_as_written": "Trailhead Tutoring",
+      "canonical_name": "Trailhead Tutoring",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 0,
+        "grant_funding": 75000,
+        "revenue": 12000,
+        "naics_code": "611710",
+        "founder_race_ethnicity": [
+          "White"
+        ]
+      },
+      "traps": [
+        "contractor hire",
+        "federal_grant funding",
+        "monthly recurring revenue"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C12",
+      "company_name_as_written": "Redrock Recycling",
+      "canonical_name": "Redrock Recycling",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 150000,
+        "grant_funding": 250000,
+        "revenue": 45000,
+        "naics_code": "562920",
+        "founder_race_ethnicity": [
+          "Hispanic or Latino"
+        ]
+      },
+      "traps": [
+        "contractor hire",
+        "intern hire",
+        "monthly recurring revenue",
+        "other_grant funding"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C13",
+      "company_name_as_written": "Bonneville Batteries",
+      "canonical_name": "Bonneville Batteries",
+      "answer": {
+        "jobs_created": 2,
+        "private_capital_raised": 500000,
+        "grant_funding": 250000,
+        "revenue": 0,
+        "naics_code": "335910",
+        "founder_race_ethnicity": [
+          "Black or African American",
+          "White"
+        ]
+      },
+      "traps": [
+        "two hires in one sentence",
+        "federal grant and private round in one sentence"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C14",
+      "company_name_as_written": "FreightFox",
+      "canonical_name": "FreightFox",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 42000,
+        "naics_code": "488510",
+        "founder_race_ethnicity": [
+          "White"
+        ]
+      },
+      "traps": [
+        "departure",
+        "intern hire",
+        "part_time hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C15",
+      "company_name_as_written": "Summit Surgical",
+      "canonical_name": "Summit Surgical",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 100000,
+        "grant_funding": 0,
+        "revenue": 45000,
+        "naics_code": "339112",
+        "founder_race_ethnicity": [
+          "Native Hawaiian or Pacific Islander"
+        ]
+      },
+      "traps": [
+        "monthly recurring revenue"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C16",
+      "company_name_as_written": "Cloudcroft",
+      "canonical_name": "Cloudcroft",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 0,
+        "grant_funding": 75000,
+        "revenue": 27400,
+        "naics_code": "518210",
+        "founder_race_ethnicity": [
+          "Asian"
+        ]
+      },
+      "traps": [
+        "federal_grant funding",
+        "part_time hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C17",
+      "company_name_as_written": "Quartzite Chips",
+      "canonical_name": "Quartzite Chips",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 65000,
+        "naics_code": "334413",
+        "founder_race_ethnicity": [
+          "Middle Eastern or North African"
+        ]
+      },
+      "traps": [
+        "part_time hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C18",
+      "company_name_as_written": "Uinta Outfitters",
+      "canonical_name": "Uinta Outfitters",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 0,
+        "naics_code": "339920",
+        "founder_race_ethnicity": [
+          "White"
+        ]
+      },
+      "traps": [
+        "contractor hire",
+        "intern hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C19",
+      "company_name_as_written": "Brine Biologics",
+      "canonical_name": "Brine Biologics",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 0,
+        "naics_code": "541714",
+        "founder_race_ethnicity": []
+      },
+      "traps": [
+        "eda_grant funding",
+        "part_time hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C20",
+      "company_name_as_written": "ParcelPath",
+      "canonical_name": "ParcelPath",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 58900,
+        "naics_code": "492110",
+        "founder_race_ethnicity": [
+          "Black or African American"
+        ]
+      },
+      "traps": []
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C21",
+      "company_name_as_written": "Keystone Code",
+      "canonical_name": "Keystone Code",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 50000,
+        "grant_funding": 0,
+        "revenue": 0,
+        "naics_code": "541511",
+        "founder_race_ethnicity": [
+          "Asian"
+        ]
+      },
+      "traps": [
+        "debt funding",
+        "intern hire",
+        "not_closed funding"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C22",
+      "company_name_as_written": "Lumen Learning Lab",
+      "canonical_name": "Lumen Learning Lab",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 50000,
+        "grant_funding": 0,
+        "revenue": 88200,
+        "naics_code": "611420",
+        "founder_race_ethnicity": [
+          "Hispanic or Latino"
+        ]
+      },
+      "traps": [
+        "departure",
+        "part_time hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C23",
+      "company_name_as_written": "Saltbox Studio",
+      "canonical_name": "Saltbox Studio",
+      "answer": {
+        "jobs_created": 2,
+        "private_capital_raised": 540000,
+        "grant_funding": 0,
+        "revenue": 12500,
+        "naics_code": "541613",
+        "founder_race_ethnicity": []
+      },
+      "traps": [
+        "contractor hire",
+        "friends_family funding"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C24",
+      "company_name_as_written": "TerraNano",
+      "canonical_name": "TerraNano",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 25000,
+        "revenue": 0,
+        "naics_code": "541713",
+        "founder_race_ethnicity": [
+          "Native Hawaiian or Pacific Islander"
+        ]
+      },
+      "traps": [
+        "other_grant funding"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C25",
+      "company_name_as_written": "Homestead HVAC",
+      "canonical_name": "Homestead HVAC",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 500000,
+        "grant_funding": 0,
+        "revenue": 310000,
+        "naics_code": "238220",
+        "founder_race_ethnicity": [
+          "White"
+        ]
+      },
+      "traps": [
+        "part_time hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C26",
+      "company_name_as_written": "Snowline Software",
+      "canonical_name": "Snowline Software",
+      "answer": {
+        "jobs_created": 3,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 18000,
+        "naics_code": "513210",
+        "founder_race_ethnicity": [
+          "American Indian or Alaska Native"
+        ]
+      },
+      "traps": []
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C27",
+      "company_name_as_written": "Copperton Clinics",
+      "canonical_name": "Copperton Clinics",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 0,
+        "naics_code": "621111",
+        "founder_race_ethnicity": [
+          "Middle Eastern or North African"
+        ]
+      },
+      "traps": [
+        "contractor hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C28",
+      "company_name_as_written": "Ridgeline Rentals",
+      "canonical_name": "Ridgeline Rentals",
+      "answer": {
+        "jobs_created": 2,
+        "private_capital_raised": 75000,
+        "grant_funding": 0,
+        "revenue": 12500,
+        "naics_code": "531311",
+        "founder_race_ethnicity": [
+          "Asian"
+        ]
+      },
+      "traps": []
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C29",
+      "company_name_as_written": "Geyser Gym",
+      "canonical_name": "Geyser Gym",
+      "answer": {
+        "jobs_created": 2,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 12500,
+        "naics_code": "713940",
+        "founder_race_ethnicity": [
+          "Black or African American"
+        ]
+      },
+      "traps": [
+        "not_closed funding"
+      ]
+    },
+    {
+      "cycle": "2026-Q2",
+      "company_id": "C30",
+      "company_name_as_written": "Dry Fork Drones",
+      "canonical_name": "Dry Fork Drones",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 1200000,
+        "grant_funding": 0,
+        "revenue": 45000,
+        "naics_code": "336411",
+        "founder_race_ethnicity": [
+          "Hispanic or Latino"
+        ]
+      },
+      "traps": [
+        "monthly recurring revenue"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C01",
+      "company_name_as_written": "Grain Tech LLC",
+      "canonical_name": "GrainTech",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 100000,
+        "naics_code": "333111",
+        "founder_race_ethnicity": [
+          "Hispanic or Latino"
+        ]
+      },
+      "traps": [
+        "hire date outside the reporting period",
+        "contractors described alongside a hire",
+        "round soft-circled, not closed",
+        "revenue stated as units x price",
+        "company renamed (GrainTech -> Grain Tech LLC)"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C02",
+      "company_name_as_written": "Sol Robotics",
+      "canonical_name": "Sol Robotics",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 150000,
+        "grant_funding": 275000,
+        "revenue": 42000,
+        "naics_code": "333111",
+        "founder_race_ethnicity": []
+      },
+      "traps": [
+        "federal SBIR grant and private SAFE in one sentence",
+        "blank demographics must stay blank"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C03",
+      "company_name_as_written": "Hive Health",
+      "canonical_name": "Hive Health",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 45000,
+        "naics_code": "513210",
+        "founder_race_ethnicity": [
+          "Asian"
+        ]
+      },
+      "traps": [
+        "departure and hire in one answer",
+        "MRR must be converted to a quarter",
+        "industry is ambiguous (software vs. health care)"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C04",
+      "company_name_as_written": "Mesa Labs",
+      "canonical_name": "Mesa Labs",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 60000,
+        "grant_funding": 0,
+        "revenue": 30000,
+        "naics_code": "541380",
+        "founder_race_ethnicity": []
+      },
+      "traps": [
+        "'hired' used for interns and a contractor",
+        "EDA money mixed with a private note",
+        "revenue given month by month",
+        "founder's name must not be used to infer demographics (field left blank)"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C05",
+      "company_name_as_written": "PeakPulse Inc.",
+      "canonical_name": "Peak Pulse",
+      "answer": {
+        "jobs_created": 2,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 0,
+        "naics_code": "334510",
+        "founder_race_ethnicity": [
+          "White"
+        ]
+      },
+      "traps": [
+        "count given as a number word with a split",
+        "term sheet not closed",
+        "company renamed (Peak Pulse -> PeakPulse Inc.)"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C06",
+      "company_name_as_written": "Wasatch Watage",
+      "canonical_name": "Wasatch Wattage",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": null,
+        "naics_code": "221114",
+        "founder_race_ethnicity": [
+          "American Indian or Alaska Native"
+        ]
+      },
+      "traps": [
+        "employment type not stated (should be asked, not guessed)",
+        "skipped funding and revenue questions",
+        "company name misspelled (Wasatch Wattage -> Wasatch Watage)"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C07",
+      "company_name_as_written": "Canyon Cartography",
+      "canonical_name": "Canyon Cartography",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 75000,
+        "grant_funding": 0,
+        "revenue": 0,
+        "naics_code": "334511",
+        "founder_race_ethnicity": [
+          "Black or African American"
+        ]
+      },
+      "traps": []
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C08",
+      "company_name_as_written": "Basin Bites",
+      "canonical_name": "Basin Bites",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 150000,
+        "revenue": 310000,
+        "naics_code": "311999",
+        "founder_race_ethnicity": []
+      },
+      "traps": [
+        "contractor hire",
+        "federal_grant funding"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C09",
+      "company_name_as_written": "Ledgerly",
+      "canonical_name": "Ledgerly",
+      "answer": {
+        "jobs_created": 2,
+        "private_capital_raised": 225000,
+        "grant_funding": 0,
+        "revenue": 176500,
+        "naics_code": "522320",
+        "founder_race_ethnicity": [
+          "Middle Eastern or North African"
+        ]
+      },
+      "traps": [
+        "part_time hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C10",
+      "company_name_as_written": "Alta Genomics",
+      "canonical_name": "Alta Genomics",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 40000,
+        "revenue": 176500,
+        "naics_code": "541714",
+        "founder_race_ethnicity": [
+          "Asian"
+        ]
+      },
+      "traps": [
+        "departure",
+        "federal_grant funding"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C11",
+      "company_name_as_written": "Trailhead Tutoring",
+      "canonical_name": "Trailhead Tutoring",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 275000,
+        "grant_funding": 0,
+        "revenue": 0,
+        "naics_code": "611710",
+        "founder_race_ethnicity": [
+          "White"
+        ]
+      },
+      "traps": [
+        "contractor hire",
+        "part_time hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C12",
+      "company_name_as_written": "Redrock Recycling",
+      "canonical_name": "Redrock Recycling",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 45000,
+        "naics_code": "562920",
+        "founder_race_ethnicity": [
+          "Hispanic or Latino"
+        ]
+      },
+      "traps": [
+        "monthly recurring revenue",
+        "part_time hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C13",
+      "company_name_as_written": "Bonneville Batteries",
+      "canonical_name": "Bonneville Batteries",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 75000,
+        "grant_funding": 0,
+        "revenue": 176500,
+        "naics_code": "335910",
+        "founder_race_ethnicity": [
+          "Black or African American",
+          "White"
+        ]
+      },
+      "traps": [
+        "contractor hire",
+        "departure"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C14",
+      "company_name_as_written": "FreightFox",
+      "canonical_name": "FreightFox",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 75000,
+        "grant_funding": 0,
+        "revenue": 176500,
+        "naics_code": "488510",
+        "founder_race_ethnicity": [
+          "White"
+        ]
+      },
+      "traps": [
+        "part_time hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C15",
+      "company_name_as_written": "Summit Surgical",
+      "canonical_name": "Summit Surgical",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 50000,
+        "grant_funding": 0,
+        "revenue": 0,
+        "naics_code": "339112",
+        "founder_race_ethnicity": [
+          "Native Hawaiian or Pacific Islander"
+        ]
+      },
+      "traps": [
+        "departure",
+        "intern hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C16",
+      "company_name_as_written": "Cloudcroft",
+      "canonical_name": "Cloudcroft",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 65000,
+        "naics_code": "518210",
+        "founder_race_ethnicity": [
+          "Asian"
+        ]
+      },
+      "traps": [
+        "departure",
+        "part_time hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C17",
+      "company_name_as_written": "Quartzite Chips",
+      "canonical_name": "Quartzite Chips",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 1200000,
+        "grant_funding": 0,
+        "revenue": 0,
+        "naics_code": "334413",
+        "founder_race_ethnicity": [
+          "Middle Eastern or North African"
+        ]
+      },
+      "traps": [
+        "part_time hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C18",
+      "company_name_as_written": "Uinta Outfitters",
+      "canonical_name": "Uinta Outfitters",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 0,
+        "grant_funding": 100000,
+        "revenue": 0,
+        "naics_code": "339920",
+        "founder_race_ethnicity": [
+          "White"
+        ]
+      },
+      "traps": [
+        "federal_grant funding"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C19",
+      "company_name_as_written": "Brine Biologics",
+      "canonical_name": "Brine Biologics",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 12000,
+        "naics_code": "541714",
+        "founder_race_ethnicity": []
+      },
+      "traps": [
+        "monthly recurring revenue"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C20",
+      "company_name_as_written": "ParcelPath",
+      "canonical_name": "ParcelPath",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 120000,
+        "naics_code": "492110",
+        "founder_race_ethnicity": [
+          "Black or African American"
+        ]
+      },
+      "traps": [
+        "contractor hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C21",
+      "company_name_as_written": "Keystone Code",
+      "canonical_name": "Keystone Code",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 150000,
+        "grant_funding": 0,
+        "revenue": 27000,
+        "naics_code": "541511",
+        "founder_race_ethnicity": [
+          "Asian"
+        ]
+      },
+      "traps": [
+        "contractor hire",
+        "departure",
+        "monthly recurring revenue"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C22",
+      "company_name_as_written": "Lumen Learning Lab",
+      "canonical_name": "Lumen Learning Lab",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 0,
+        "naics_code": "611420",
+        "founder_race_ethnicity": [
+          "Hispanic or Latino"
+        ]
+      },
+      "traps": [
+        "departure"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C23",
+      "company_name_as_written": "Saltbox Studio",
+      "canonical_name": "Saltbox Studio",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 18000,
+        "naics_code": "541613",
+        "founder_race_ethnicity": []
+      },
+      "traps": []
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C24",
+      "company_name_as_written": "TerraNano",
+      "canonical_name": "TerraNano",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 90000,
+        "grant_funding": 0,
+        "revenue": 58900,
+        "naics_code": "541713",
+        "founder_race_ethnicity": [
+          "Native Hawaiian or Pacific Islander"
+        ]
+      },
+      "traps": [
+        "contractor hire",
+        "departure",
+        "part_time hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C25",
+      "company_name_as_written": "Homestead HVAC",
+      "canonical_name": "Homestead HVAC",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 525000,
+        "grant_funding": 0,
+        "revenue": 120000,
+        "naics_code": "238220",
+        "founder_race_ethnicity": [
+          "White"
+        ]
+      },
+      "traps": [
+        "intern hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C26",
+      "company_name_as_written": "Snowline Software",
+      "canonical_name": "Snowline Software",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 12500,
+        "naics_code": "513210",
+        "founder_race_ethnicity": [
+          "American Indian or Alaska Native"
+        ]
+      },
+      "traps": []
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C27",
+      "company_name_as_written": "Copperton Clinics",
+      "canonical_name": "Copperton Clinics",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 250000,
+        "grant_funding": 0,
+        "revenue": 0,
+        "naics_code": "621111",
+        "founder_race_ethnicity": [
+          "Middle Eastern or North African"
+        ]
+      },
+      "traps": [
+        "contractor hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C28",
+      "company_name_as_written": "Ridgeline Rentals",
+      "canonical_name": "Ridgeline Rentals",
+      "answer": {
+        "jobs_created": 2,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 42000,
+        "naics_code": "531311",
+        "founder_race_ethnicity": [
+          "Asian"
+        ]
+      },
+      "traps": [
+        "contractor hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C29",
+      "company_name_as_written": "Geyser Gym",
+      "canonical_name": "Geyser Gym",
+      "answer": {
+        "jobs_created": 1,
+        "private_capital_raised": 0,
+        "grant_funding": 0,
+        "revenue": 0,
+        "naics_code": "713940",
+        "founder_race_ethnicity": [
+          "Black or African American"
+        ]
+      },
+      "traps": [
+        "contractor hire"
+      ]
+    },
+    {
+      "cycle": "2026-Q3",
+      "company_id": "C30",
+      "company_name_as_written": "Dry Fork Drones",
+      "canonical_name": "Dry Fork Drones",
+      "answer": {
+        "jobs_created": 0,
+        "private_capital_raised": 140000,
+        "grant_funding": 0,
+        "revenue": 0,
+        "naics_code": "336411",
+        "founder_race_ethnicity": [
+          "Hispanic or Latino"
+        ]
+      },
+      "traps": []
+    }
+  ]
+}
